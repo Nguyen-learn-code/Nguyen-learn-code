@@ -1,16 +1,13 @@
-## Hi there 👋
+![Header](./github-header-banner.png)
 
-<!--
-**Nguyen-learn-code/Nguyen-learn-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Now I'm IT Student · Backend Engineering · Full-Stack 
 
-Here are some ideas to get you started:
+I build scalable backend systems and practical applications,
+with a strong interest in software architecture, AI, and robotics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+💻 Languages & Tools
+
+<p align="center"> <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,python,ts,js,dart,react,tailwind,flutter,postgres,mongodb,docker,git,github,linux,ubuntu,vscode,visualstudio,figma,ros&perline=11" /> </p>
+
