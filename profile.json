@@ -1,0 +1,293 @@
+{
+  "username": "Nguyen-learn-code",
+  "name": "Nguyen",
+  "banner": {
+    "title": "BEYOND THE HORIZON",
+    "subtitle": "Nguyen — Software Developer",
+    "location": "Nha Trang, Vietnam",
+    "coordinates": "12.2388° N  ·  109.1967° E"
+  },
+  "tagline": "Rooted in Vietnam. Inspired by the ocean. Built with code.",
+  "about": [
+    "I'm Nguyen, a backend-focused software engineer from Nha Trang, the coastal city in the banner above. I specialise in ASP.NET Core and enjoy designing clean, modular backend architectures and building APIs and services that stay scalable and maintainable as they grow.",
+    "Right now I'm deepening my distributed-systems skills while broadening into full-stack development."
+  ],
+  "facts": [
+    [
+      "Focus",
+      "backend engineering with C# and ASP.NET Core"
+    ],
+    [
+      "Architecture",
+      "Clean Architecture, CQRS, Vertical Slice, Modular Monolith, Microservices"
+    ],
+    [
+      "Robotics",
+      "backend services that dispatch, monitor and safely control fleets of autonomous mobile robots"
+    ],
+    [
+      "Broadening into",
+      "full-stack development with React and TypeScript"
+    ],
+    [
+      "Based in",
+      "Nha Trang, Vietnam · UTC+7"
+    ]
+  ],
+  "arsenal": [
+    {
+      "harbor": "Languages",
+      "glyph": "compass",
+      "items": [
+        {
+          "name": "C#",
+          "icon": "csharp"
+        },
+        {
+          "name": "Java",
+          "icon": "java"
+        },
+        {
+          "name": "C/C++",
+          "icon": "cplusplus"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "typescript"
+        }
+      ]
+    },
+    {
+      "harbor": "Backend",
+      "glyph": "anchor",
+      "items": [
+        {
+          "name": "ASP.NET Core",
+          "icon": "dotnetcore"
+        },
+        {
+          "name": "EF Core",
+          "icon": "efcore"
+        },
+        {
+          "name": "REST",
+          "icon": "rest"
+        },
+        {
+          "name": "gRPC",
+          "icon": "grpc"
+        },
+        {
+          "name": "SignalR",
+          "icon": "signalr"
+        },
+        {
+          "name": "Swagger",
+          "icon": "swagger"
+        },
+        {
+          "name": "RabbitMQ",
+          "icon": "rabbitmq"
+        },
+        {
+          "name": "MQTT · Mosquitto",
+          "icon": "mosquitto"
+        },
+        {
+          "name": "MQTTnet",
+          "icon": "mqtt"
+        }
+      ]
+    },
+    {
+      "harbor": "Architecture",
+      "glyph": "wheel",
+      "items": [
+        {
+          "name": "Clean Architecture",
+          "icon": "clean"
+        },
+        {
+          "name": "CQRS · MediatR",
+          "icon": "cqrs"
+        },
+        {
+          "name": "Repository Pattern",
+          "icon": "repository"
+        },
+        {
+          "name": "Vertical Slice",
+          "icon": "slice"
+        },
+        {
+          "name": "Modular Monolith",
+          "icon": "modular"
+        },
+        {
+          "name": "Microservices",
+          "icon": "microservices"
+        }
+      ]
+    },
+    {
+      "harbor": "Databases",
+      "glyph": "depth",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "icon": "postgresql"
+        },
+        {
+          "name": "SQL Server",
+          "icon": "sqlserver"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "mongodb"
+        }
+      ]
+    },
+    {
+      "harbor": "Security",
+      "glyph": "anchor",
+      "items": [
+        {
+          "name": "JWT",
+          "icon": "jwt"
+        },
+        {
+          "name": "OAuth2",
+          "icon": "oauth"
+        },
+        {
+          "name": "2FA · TOTP",
+          "icon": "totp"
+        },
+        {
+          "name": "RBAC",
+          "icon": "rbac"
+        }
+      ]
+    },
+    {
+      "harbor": "Testing & Quality",
+      "glyph": "compass",
+      "items": [
+        {
+          "name": "xUnit",
+          "icon": "xunit"
+        },
+        {
+          "name": "NUnit",
+          "icon": "nunit"
+        },
+        {
+          "name": "Testcontainers",
+          "icon": "testcontainers"
+        },
+        {
+          "name": "FluentValidation",
+          "icon": "fluentvalidation"
+        }
+      ]
+    },
+    {
+      "harbor": "DevOps & Cloud",
+      "glyph": "lighthouse",
+      "items": [
+        {
+          "name": "Docker",
+          "icon": "docker"
+        },
+        {
+          "name": "Google Cloud",
+          "icon": "googlecloud"
+        },
+        {
+          "name": "Jenkins CI/CD",
+          "icon": "jenkins"
+        },
+        {
+          "name": "Git",
+          "icon": "git"
+        }
+      ]
+    },
+    {
+      "harbor": "Frontend",
+      "glyph": "sail",
+      "items": [
+        {
+          "name": "React",
+          "icon": "react"
+        },
+        {
+          "name": "React Native · Expo",
+          "icon": "expo"
+        },
+        {
+          "name": "Vite",
+          "icon": "vite"
+        },
+        {
+          "name": "Axios",
+          "icon": "axios"
+        },
+        {
+          "name": "Tailwind CSS",
+          "icon": "tailwind"
+        }
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "label": "Email",
+      "value": "trungnguyen18nt@gmail.com",
+      "url": "mailto:trungnguyen18nt@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Facebook",
+      "value": "trung.nguyen.239829",
+      "url": "https://www.facebook.com/trung.nguyen.239829",
+      "icon": "facebook"
+    },
+    {
+      "label": "GitHub",
+      "value": "@Nguyen-learn-code",
+      "url": "https://github.com/Nguyen-learn-code",
+      "icon": "github"
+    }
+  ],
+  "skillNotes": [
+    [
+      "Backend services",
+      "ASP.NET Core Web APIs with EF Core, documented with Swagger"
+    ],
+    [
+      "Architecture",
+      "Clean Architecture and CQRS with MediatR, Vertical Slice Architecture, Modular Monolith and Microservices"
+    ],
+    [
+      "Communication",
+      "REST and gRPC between services, real-time updates with SignalR, messaging over RabbitMQ and MQTT (Mosquitto, MQTTnet)"
+    ],
+    [
+      "Security",
+      "JWT and OAuth2 authentication, 2FA (TOTP), role- and permission-based access control"
+    ],
+    [
+      "Data",
+      "PostgreSQL, SQL Server and MongoDB"
+    ],
+    [
+      "Quality & delivery",
+      "unit and integration tests with xUnit, NUnit and Testcontainers; Git-based code review; Jenkins CI/CD; Docker; Google Cloud"
+    ],
+    [
+      "Frontend",
+      "React, React Native (Expo), TypeScript, Vite and Tailwind CSS"
+    ]
+  ]
+}
